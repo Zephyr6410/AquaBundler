@@ -1,35 +1,52 @@
 # Pumpfun-bundler
-An open-source #Solana #Bundler for #Pump.Fun that enables you to create a token and package it with 25 purchases.
+An open-source **#Solana Bundler** for **#Pump.Fun** that lets you create and launch tokens bundled with 25 automated purchases.
 
-Introducing the Open-Source Pump.Fun Bundler – the ultimate tool for seamless bundling on Pump.Fun, complete with advanced profile creation and anti-bubble map features!
+Introducing the **Pump.Fun Bundler** – a powerful open-source tool designed for seamless token bundling, featuring advanced wallet profile generation and built-in **anti-bubble map protection**.
 
-This free, open-source solution provides an efficient self-bundling script for Pump.Fun, allowing you to launch tokens using 20 unique wallets and profiles.
+With this efficient, self-contained bundling script, you can launch tokens using up to **20 unique wallets**, each with distinct randomized profiles.
 
-Achieve launches that are fully bubble map-proof and resistant to Photon SB marks.
+Achieve **bubble map-proof launches** and ensure your tokens remain fully resistant to **Photon SB markings** for cleaner, more authentic market activity.
 
 ## Example
 
 Buy bundle: https://explorer.jito.wtf/bundle/4f1f4d21b0f5e3d5ca3311abeec64c35931f9170a843d267dafbafa7783d5f69
 
-## Features
-### Intuitive User Interface
-💊 Effortless Navigation: Enjoy a user-friendly, fully automated interface designed to maximize efficiency and ease of use.
-### Sophisticated Profile Generation
-🧑 Randomized Profiles: Automatically create unique profiles for each wallet, ensuring authenticity with wallets holding diverse random tokens.
-### Custom LUT Optimization
-🔥 Tailored Look-Up Table (LUT): Optimize your launch strategies using our bespoke LUT program, designed for precision and performance.
-### Automated Supply Management
-🚨 Smart Supply Deviation: Effortlessly manage supply deviations to ensure smooth and efficient token launches.
-### Configurable Buyer Setup
-🔔 Personalized Buyers: Configure up to 20 unique keypair buyers to tailor your launch strategies to your goals.
-### Exceptional Performance
-🤖 Speed and Stability: Experience industry-leading performance, reliability, and speed with our advanced tool.
-### Integrated Onchain Program
-📂 Onchain Functionality: Utilize our custom onchain program for seamless integration and enhanced operations.
-### Advanced Selling Strategies
-💸 Dynamic Sell Strategies: Execute complex percentage-based sell strategies across all keypairs simultaneously for optimal results.
-### Additional Features
-Unlock even more tools and functionalities designed to streamline your launches and maximize your profits on Pump.Fun.
+## 🚀 Features
+🧭 Intuitive User Experience
+
+💊 Seamless Navigation: Interact through a modern, fully automated dashboard built for efficiency and simplicity.
+
+🧩 Intelligent Profile Management
+
+🧑 Randomized Wallet Profiles: Instantly generate authentic wallet profiles — each uniquely randomized with diverse token holdings for realism and reliability.
+
+⚙️ Custom LUT Optimization
+
+🔥 Precision Look-Up Table (LUT): Leverage our custom LUT engine to fine-tune your token launch behavior with unmatched control and precision.
+
+🪙 Automated Supply Control
+
+🚨 Smart Supply Balancing: Automatically adjust supply deviations to maintain stability and consistency throughout your launch lifecycle.
+
+🧠 Configurable Buyer Automation
+
+🔔 Multi-Keypair Buyers: Set up and manage up to 20 independent buyer keypairs, each customizable to your desired launch strategy.
+
+⚡ High-Performance Execution
+
+🤖 Speed & Reliability: Built on advanced asynchronous processing for industry-grade speed, uptime, and scalability.
+
+🔗 On-Chain Integration
+
+📂 Seamless Onchain Program: Integrate directly with our custom Solana smart contracts to ensure smooth, on-chain synchronization and automation.
+
+💰 Adaptive Sell Strategies
+
+💸 Dynamic Selling Logic: Deploy complex, percentage-based sell strategies across all keypairs simultaneously — maximizing efficiency and profits.
+
+🧰 Extended Toolkit
+
+🔓 More Power, Less Effort: Unlock a full suite of advanced utilities crafted to simplify, accelerate, and optimize your Pump.fun token launches.
 
 ## Contact Info
 
